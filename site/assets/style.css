@@ -109,4 +109,17 @@ a:hover { text-decoration: none; }
   body { background: white; }
   .site-nav, .site-header .site-tagline { display: none; }
   .guide-list li, .intro, .usage { border: 1px solid #ccc; break-inside: avoid; }
+  .checklist li::before { content: "[   ] "; }
+  pre { white-space: pre-wrap; word-wrap: break-word; }
+}
+
+@media print and (max-width: 800px) {
+  .wrapper { padding: 0 0.5rem; }
+}
+
+@media (max-width: 600px) {
+  .wrapper { padding: 0 1rem; }
+  .site-nav .wrapper { gap: 0.5rem; }
+  .site-nav a { font-size: 0.85rem; padding: 0.2rem 0.4rem; }
+  h2 { font-size: 1.2rem; }
 }
