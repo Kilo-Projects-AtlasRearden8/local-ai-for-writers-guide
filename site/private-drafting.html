@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2. Private Drafting — Local AI for Writers</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1 class="site-title">Local AI for Writers</h1>
+    <p class="site-credit">Published by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="ollama-setup.html">1. Ollama Setup</a>
+    <a href="private-drafting.html">2. Private Drafting</a>
+    <a href="prompt-card.html">3. Printable Prompt Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <article class="guide-page">
+    <h1>Private Drafting: Blurbs, Emails, and Marketing Copy</h1>
+    <p><em>Part 2 of the beginner manual for indie authors running AI locally.</em></p>
+    <p><a href="index.html">&larr; Back to home</a> &nbsp;|&nbsp; <a href="ollama-setup.html">&larr; Previous: Ollama Setup</a></p>
+
+    <h2>The private drafting workflow</h2>
+    <ol>
+      <li>Write a rough draft yourself in a plain text file or your favorite writing app.</li>
+      <li>Copy the draft into Ollama with a specific instruction.</li>
+      <li>Read the model's reply and pick the parts you like.</li>
+      <li>Paste the result back into your document, revise it in your own voice, and repeat as needed.</li>
+    </ol>
+
+    <h2>Drafting a book blurb</h2>
+    <p>Start Ollama:</p>
+    <pre><code>ollama run llama3.2</code></pre>
+    <p>Then paste this, replacing the bracketed parts:</p>
+    <pre><code>You are a helpful, encouraging writing coach who specializes in book blurbs. I am an indie author. I will give you a rough draft of a book blurb. Your job is to suggest two or three rewritten versions that:
+
+1. Hook the reader in the first sentence.
+2. Clarify the protagonist, the setting, and the central conflict.
+3. End with a clear reason to read the book.
+4. Stay under 200 words each.
+5. Sound warm and human, not hypey.
+
+Do not invent plot details that are not in my draft. If something is unclear, say so and ask one question instead of guessing.
+
+Here is my rough draft:
+[PASTE YOUR BLURB DRAFT HERE]</code></pre>
+
+    <h2>Drafting a newsletter email</h2>
+    <pre><code>You are a kind, plain-spoken writing assistant who helps indie authors write newsletter emails. I will give you a few bullet points about my book or my writing life. Your job is to draft:
+
+1. Three subject line options, each under 50 characters.
+2. A short email (under 250 words) that opens warmly, shares the update in plain English, and ends with one clear call to action.
+3. A "P.S." line that feels personal, like a note from a friend.
+
+Tone: warm, humble, never condescending, never hypey.
+
+Here are my notes:
+[PASTE YOUR NOTES HERE]</code></pre>
+
+    <h2>Drafting marketing copy</h2>
+    <h3>Tagline prompt</h3>
+    <pre><code>Write five one-sentence taglines for my book. Each tagline must be under twelve words, sound like a real person said it, and avoid cliches like "gripping" or "rollercoaster." My book is about: [ONE SENTENCE ABOUT YOUR BOOK]</code></pre>
+    <h3>Social post prompt</h3>
+    <pre><code>Write three short social media posts announcing my book launch. Each post should be under 100 words, sound friendly and low-pressure, and include a placeholder for my purchase link. Do not use all caps or emoji spam.</code></pre>
+    <h3>Amazon ad text prompt</h3>
+    <pre><code>Write four Amazon ad headlines and four ad descriptions for my book. Each headline under ten words, each description under fifty words. Tone: helpful, not salesy. My book: [BLURB SENTENCE]</code></pre>
+
+    <h2>Keeping it private: a checklist</h2>
+    <ul class="checklist">
+      <li>Ollama is running locally on your computer.</li>
+      <li>You downloaded the model with <code>ollama pull</code>.</li>
+      <li>You are not copying drafts into a web browser chat interface.</li>
+      <li>You are not logged into any AI account while drafting.</li>
+      <li>You can turn off Wi-Fi and still run <code>ollama run llama3.2</code>.</li>
+    </ul>
+
+    <p><a href="prompt-card.html">Next: Printable Prompt Card &rarr;</a></p>
+    <p class="source-link">Source: <a href="../docs/02-private-drafting.md">docs/02-private-drafting.md</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrapper">
+    <p>&copy; 2026 Asdale Dynamics, LLC. Local-first, private, no accounts, no subscriptions.</p>
+  </div>
+</footer>
+
+</body>
+</html>

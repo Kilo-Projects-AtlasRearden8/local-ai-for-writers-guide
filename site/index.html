@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local AI for Writers — Asdale Dynamics, LLC</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1 class="site-title">Local AI for Writers</h1>
+    <p class="site-tagline">Private drafting of blurbs, emails, and marketing copy with Ollama — no accounts, no subscriptions.</p>
+    <p class="site-credit">Published by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="ollama-setup.html">1. Ollama Setup</a>
+    <a href="private-drafting.html">2. Private Drafting</a>
+    <a href="prompt-card.html">3. Printable Prompt Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <section class="intro">
+    <h2>Write your book's marketing copy in private</h2>
+    <p>Indie authors often paste unpublished blurbs and newsletter drafts into public chatbots. That sends your manuscript to someone else's server, costs a monthly fee, requires an account, and needs an internet connection.</p>
+    <p>This beginner manual shows you how to run <strong>Ollama</strong> on your own laptop so you can draft blurbs, emails, and marketing copy entirely offline. Nothing you write leaves your computer.</p>
+  </section>
+
+  <section class="guides">
+    <h2>Guides</h2>
+    <ul class="guide-list">
+      <li>
+        <h3><a href="ollama-setup.html">1. Setting Up Ollama</a></h3>
+        <p>Download and install Ollama, run your first model, and verify it works offline. Covers Mac, Windows, and Linux.</p>
+      </li>
+      <li>
+        <h3><a href="private-drafting.html">2. Private Drafting</a></h3>
+        <p>Copy-paste prompt templates for KDP blurbs, newsletter emails, taglines, social posts, and Amazon ad copy. Includes a before-and-after example.</p>
+      </li>
+      <li>
+        <h3><a href="prompt-card.html">3. Printable Prompt Card</a></h3>
+        <p>A one-page reference card of prompts and commands to tape to your monitor.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="usage">
+    <h2>Usage</h2>
+    <p>Read the guides in order, or jump to the one you need:</p>
+    <pre><code># 1. Install Ollama from ollama.com, then:
+ollama --version
+ollama run llama3.2
+
+# 2. Start a writing session and paste a prompt from docs/02-private-drafting.md
+ollama run llama3.2
+
+# 3. Print the prompt card for quick reference
+# Open docs/03-prompt-card.md and print it
+</code></pre>
+  </section>
+
+  <section class="credit">
+    <h2>About</h2>
+    <p>Created for Dylan Asdale, registered nurse turned AI author and founder of <strong>Asdale Dynamics, LLC</strong> (Indiana, formed October 2026). Asdale Dynamics publishes beginner-friendly AI education, books, and practical tools. His book <em>The Massive AI Manual</em> and hub site dylanasdale.github.io explain AI "like a friend would": plain English, step by step, never condescending.</p>
+    <p>This guide is open source under the MIT License. See <a href="../LICENSE">LICENSE</a>.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrapper">
+      <p>&copy; 2026 Asdale Dynamics, LLC. Local-first, private, no accounts, no subscriptions.</p>
+    </div>
+  </footer>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "local-ai-for-writers-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for indie authors running AI locally with Ollama",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT"
+}

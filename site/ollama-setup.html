@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1. Ollama Setup — Local AI for Writers</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1 class="site-title">Local AI for Writers</h1>
+    <p class="site-credit">Published by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="ollama-setup.html">1. Ollama Setup</a>
+    <a href="private-drafting.html">2. Private Drafting</a>
+    <a href="prompt-card.html">3. Printable Prompt Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <article class="guide-page">
+    <h1>Setting Up Ollama for Private AI Writing</h1>
+    <p><em>Part 1 of the beginner manual for indie authors running AI locally.</em></p>
+    <p><a href="index.html">&larr; Back to home</a></p>
+
+    <h2>What this guide is for</h2>
+    <p>You are an indie author. You write blurbs, newsletter emails, and marketing copy for your books. You want help from AI, but you do not want your unpublished manuscript excerpts sent to a public chatbot, you do not want to pay a monthly subscription, and you do not want to create yet another account just to polish a paragraph.</p>
+    <p>This guide walks you through installing Ollama, a free program that runs AI models entirely on your own computer. Once a model is downloaded, you never need an internet connection again, no company reads your drafts, and nothing you write leaves your machine.</p>
+
+    <h2>What Ollama is</h2>
+    <p>Ollama is open-source software that lets you download and run large language models (LLMs) locally. Think of it like a music player, but instead of playing songs it runs AI models. You download a model once—say, a small, fast model like <code>llama3.2</code>—and then you can chat with it, ask it to rewrite a blurb, or have it draft a newsletter email, all from your terminal.</p>
+    <ul>
+      <li>Ollama is free to download and use.</li>
+      <li>Models run on your computer, not on someone else's server.</li>
+      <li>After the initial model download, you can work completely offline.</li>
+      <li>You do not need to create an account, enter a credit card, or subscribe to anything.</li>
+    </ul>
+
+    <h2>Why local AI matters for authors</h2>
+    <p>When you paste an unpublished scene or a draft blurb into a public web chatbot, that text typically travels to the company's servers. Depending on that service's terms, it may be used to train future models, reviewed by human contractors, or stored in logs you cannot delete. For an author, that means an unreleased plot twist or an unannounced book title could surface in someone else's AI-generated output before you ever publish it.</p>
+    <p>Running Ollama locally removes that risk. Your drafts stay on your hard drive. There is no training-data opt-out to hunt through, no privacy policy to decipher, and no account to delete if you change your mind.</p>
+
+    <h2>Step 1: Check whether you already have Ollama</h2>
+    <p>Open your terminal. On macOS, open Terminal. On Windows, open PowerShell or Command Prompt. On Linux, open your terminal emulator.</p>
+    <pre><code>ollama --version</code></pre>
+    <p>If you see something like <code>ollama version is 0.5.7</code>, Ollama is already installed and you can skip to Step 3. If you see an error like <code>command not found: ollama</code>, continue to Step 2.</p>
+
+    <h2>Step 2: Install Ollama</h2>
+    <h3>macOS</h3>
+    <p>Go to ollama.com and download Ollama for macOS, or install it with Homebrew:</p>
+    <pre><code>brew install ollama</code></pre>
+    <p>After installation, start the Ollama app from your Applications folder.</p>
+
+    <h3>Windows</h3>
+    <p>Go to ollama.com and download the Windows installer. Run it and follow the prompts.</p>
+
+    <h3>Linux</h3>
+    <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+    <p>After it finishes, start the service:</p>
+    <pre><code>systemctl start ollama
+systemctl enable ollama</code></pre>
+
+    <h2>Step 3: Verify Ollama is running</h2>
+    <pre><code>ollama --version
+ollama list</code></pre>
+
+    <h2>Step 4: Download your first model</h2>
+    <pre><code>ollama run llama3.2</code></pre>
+    <p>Ollama will download the <code>llama3.2</code> model (about 2 GB) and then start a chat session. Type a short test:</p>
+    <pre><code>Say hello in one sentence.</code></pre>
+    <p>Type <code>/bye</code> to exit the chat.</p>
+    <p>To download a model without starting a chat:</p>
+    <pre><code>ollama pull phi3</code></pre>
+
+    <h2>Step 5: Run a model for writing</h2>
+    <pre><code>ollama run llama3.2</code></pre>
+    <p>Then paste:</p>
+    <pre><code>Rewrite this book blurb to sound warmer and hook the reader in the first sentence: [paste your blurb here]</code></pre>
+    <p>Type <code>/bye</code> when you are done.</p>
+
+    <h2>Step 6: Managing models</h2>
+    <pre><code>ollama list
+ollama rm llama3.2</code></pre>
+
+    <h2>Choosing the right model size</h2>
+    <ul>
+      <li><code>1b</code> to <code>3b</code>: Fast, runs on most laptops, good for simple rewrites and short blurbs.</li>
+      <li><code>7b</code>: Stronger writing, needs about 8 GB of RAM free.</li>
+      <li><code>13b</code> and up: Best quality, needs 16 GB or more of RAM, slower.</li>
+    </ul>
+
+    <h2>Quick start checklist</h2>
+    <ul class="checklist">
+      <li>Install Ollama from ollama.com.</li>
+      <li>Run <code>ollama --version</code> to confirm it is installed.</li>
+      <li>Run <code>ollama run llama3.2</code> to download your first model.</li>
+      <li>Type a writing request, try the reply, then type <code>/bye</code>.</li>
+      <li>Disconnect your internet and try again—it should still work.</li>
+    </ul>
+
+    <p><a href="private-drafting.html">Next: Private Drafting &rarr;</a></p>
+    <p class="source-link">Source: <a href="../docs/01-ollama-setup.md">docs/01-ollama-setup.md</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrapper">
+    <p>&copy; 2026 Asdale Dynamics, LLC. Local-first, private, no accounts, no subscriptions.</p>
+  </div>
+</footer>
+
+</body>
+</html>

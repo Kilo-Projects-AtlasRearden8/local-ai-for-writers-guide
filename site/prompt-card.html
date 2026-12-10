@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3. Printable Prompt Card — Local AI for Writers</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1 class="site-title">Local AI for Writers</h1>
+    <p class="site-credit">Published by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+</header>
+
+<nav class="site-nav">
+  <div class="wrapper">
+    <a href="index.html">Home</a>
+    <a href="ollama-setup.html">1. Ollama Setup</a>
+    <a href="private-drafting.html">2. Private Drafting</a>
+    <a href="prompt-card.html">3. Printable Prompt Card</a>
+  </div>
+</nav>
+
+<main class="wrapper">
+  <article class="guide-page">
+    <h1>Printable Prompt Card for AI-Assisted Authoring</h1>
+    <p><em>Part 3 of the beginner manual. Print this page and tape it to your monitor.</em></p>
+    <p><a href="index.html">&larr; Back to home</a> &nbsp;|&nbsp; <a href="private-drafting.html">&larr; Previous: Private Drafting</a></p>
+
+    <h2>Before you start</h2>
+    <ul>
+      <li>Ollama installed and running (see Part 1).</li>
+      <li>A model downloaded: <code>ollama pull llama3.2</code></li>
+      <li>Start a session: <code>ollama run llama3.2</code></li>
+      <li>Exit a session: <code>/bye</code></li>
+    </ul>
+
+    <h2>Blurb prompts</h2>
+    <pre><code>Rewrite this book blurb to hook the reader in the first sentence, clarify the protagonist and central conflict, and end with a reason to read. Keep each version under 200 words. Sound warm and human. Do not invent plot details not in my draft:
+
+[PASTE BLURB]</code></pre>
+    <pre><code>Give me three blurb options: one warm and cozy, one punchy and short under 100 words, and one that leads with the main conflict. My book is about:
+
+[ONE SENTENCE]</code></pre>
+
+    <h2>Newsletter email prompts</h2>
+    <pre><code>Write three subject lines under 50 characters. Then write a short email (under 250 words) that opens warmly, shares this update in plain English, and ends with one clear call to action. Add a personal P.S. Tone: humble, not hypey:
+
+[YOUR NOTES]</code></pre>
+    <pre><code>Draft a launch announcement email for my book. Include a friendly opening, one paragraph about the story, a preorder link placeholder, and an ask for reviews. Keep it under 200 words:
+
+[BOOK DETAILS]</code></pre>
+
+    <h2>Marketing copy prompts</h2>
+    <pre><code>Write five one-sentence taglines under twelve words each. Avoid cliches like "gripping" or "rollercoaster." My book:
+
+[ONE SENTENCE]</code></pre>
+    <pre><code>Write three social media posts under 100 words each, friendly and low-pressure, with a placeholder for my purchase link:
+
+[BOOK TITLE AND GENRE]</code></pre>
+    <pre><code>Write four Amazon ad headlines under ten words and four descriptions under fifty words. Tone: helpful, not salesy:
+
+[BLURB SENTENCE]</code></pre>
+
+    <h2>Privacy checklist</h2>
+    <ul class="checklist">
+      <li>Ollama is running locally on my computer</li>
+      <li>The model was downloaded with <code>ollama pull</code></li>
+      <li>I am not using a web chat interface</li>
+      <li>I am not logged into any AI account</li>
+      <li>I can turn off Wi-Fi and still run <code>ollama run llama3.2</code></li>
+    </ul>
+
+    <h2>Quick commands</h2>
+    <pre><code>Start a model:   ollama run llama3.2
+List models:     ollama list
+Download model:  ollama pull phi3
+Remove model:    ollama rm llama3.2
+Check version:   ollama --version
+Exit chat:       /bye</code></pre>
+
+    <p class="source-link">Source: <a href="../docs/03-prompt-card.md">docs/03-prompt-card.md</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrapper">
+    <p>&copy; 2026 Asdale Dynamics, LLC. Local-first, private, no accounts, no subscriptions.</p>
+  </div>
+</footer>
+
+</body>
+</html>
